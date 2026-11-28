@@ -1,0 +1,8 @@
+*.csv
+data/
+logs/
+screenshots/
+*.pdf
+__pycache__/
+.git/
+.env
